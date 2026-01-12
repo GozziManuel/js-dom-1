@@ -8,10 +8,12 @@ button.addEventListener("click", function () {
     whiteLamp.classList.add("d-block");
     yellowLamp.classList.remove("d-block");
     yellowLamp.classList.add("d-none");
+    button.innerHTML = "Spegni";
   } else {
     whiteLamp.classList.add("d-none");
     whiteLamp.classList.remove("d-block");
     yellowLamp.classList.add("d-block");
     yellowLamp.classList.remove("d-none");
+    button.innerHTML = "Accendi";
   }
 });
